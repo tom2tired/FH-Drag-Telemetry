@@ -1,0 +1,166 @@
+FH Drag Telemetry 1.0.0
+=======================
+
+(Deutsche Version weiter unten)
+
+Hey, thanks for downloading!
+
+FH Drag Telemetry is a little overlay that times your drag runs in Forza
+Horizon - 0-100, the quarter mile, trap speeds and so on - and remembers your
+best times for every car. You don't have to press anything, it just notices
+when you launch.
+
+
+GETTING STARTED
+---------------
+
+1. Install it
+   Run FH_Drag_Telemetry_1.0.0_Setup.exe and click through. You don't need
+   admin rights.
+
+   Windows might say "Windows protected your PC". That's only because the app
+   is new and I can't afford a code-signing certificate. Click "More info",
+   then "Run anyway".
+
+2. Turn on Data Out in the game
+   Settings > HUD and Gameplay > Data Out
+     Data Out ................ On
+     Data Out IP Address ..... 127.0.0.1
+     Data Out IP Port ........ 5300
+
+3. Play in borderless or windowed mode
+   Windows can't show anything on top of exclusive fullscreen.
+
+4. Only if you have the Xbox app / Game Pass version:
+   Open PowerShell as administrator and run these two lines once:
+
+     Get-AppxPackage *forza* | Select Name, PackageFamilyName
+     CheckNetIsolation LoopbackExempt -a -n=<the PackageFamilyName from above>
+
+   Without this, the game isn't allowed to send data to your own PC.
+   Steam players can skip this step.
+
+That's it. Start the app, drive, and the overlay should say "Live" at the top.
+
+
+HOW TO DO A RUN
+---------------
+
+Stop the car completely. When the overlay turns green and says
+"Ready - launch!", floor it. The timer starts on its own the moment you
+move, and the run ends when you brake or come to a stop.
+
+  O              show / hide the overlay
+  Shift+O        reset the current run
+  Ctrl+Shift+O   reset everything for this car, best times included
+                 (press it twice - so it can't happen by accident)
+  Ctrl+O         open the settings
+
+You can change all keys in the settings. Drag the overlay with your mouse to
+move it. Right-click it for more options. The little speedometer icon next to
+your clock lets you quit the app.
+
+There's a "Compact mode" button in the bottom right corner if you only want
+the essentials on screen.
+
+
+SOMETHING NOT WORKING?
+----------------------
+
+"No data" ............ Double-check the Data Out settings. On Game Pass you
+                       need step 4.
+Overlay not visible .. Switch the game to borderless / windowed.
+"Unknown car" ........ Right-click the overlay and choose "Name this car".
+                       Cars added in newer game updates may be missing.
+
+Your settings and best times live in %APPDATA%\FH Drag Telemetry. They stay
+there when you update or uninstall. If something goes wrong, the log.txt in
+that folder helps me a lot - feel free to post it in the comments on Nexus.
+
+Have fun and good launches!
+
+
+-------------------------------------------------------------------------------
+
+
+FH Drag Telemetry 1.0.0 - Deutsch
+=================================
+
+Hey, danke fürs Herunterladen!
+
+FH Drag Telemetry ist ein kleines Overlay, das deine Drag-Läufe in Forza
+Horizon misst - 0-100, die Viertelmeile, Trap-Speeds und so weiter - und sich
+deine Bestzeiten für jedes Auto merkt. Du musst nichts drücken, es merkt von
+selbst, wann du losfährst.
+
+
+SO GEHT'S LOS
+-------------
+
+1. Installieren
+   FH_Drag_Telemetry_1.0.0_Setup.exe starten und durchklicken. Admin-Rechte
+   brauchst du nicht.
+
+   Kann sein, dass Windows "Der Computer wurde durch Windows geschützt"
+   anzeigt. Das liegt nur daran, dass die App neu ist und kein teures
+   Signatur-Zertifikat hat. Einfach auf "Weitere Informationen" und dann
+   "Trotzdem ausführen" klicken.
+
+2. Data Out im Spiel einschalten
+   Einstellungen > HUD und Gameplay > Data Out
+     Data Out ................ An
+     Data Out IP-Adresse ..... 127.0.0.1
+     Data Out IP-Port ........ 5300
+
+3. Im randlosen Fenster oder Fenstermodus spielen
+   Über exklusivem Vollbild kann Windows nichts anzeigen.
+
+4. Nur bei der Xbox-App / Game-Pass-Version:
+   PowerShell als Administrator öffnen und diese zwei Zeilen einmal ausführen:
+
+     Get-AppxPackage *forza* | Select Name, PackageFamilyName
+     CheckNetIsolation LoopbackExempt -a -n=<der PackageFamilyName von oben>
+
+   Ohne das darf das Spiel keine Daten an deinen eigenen PC schicken.
+   Auf Steam kannst du den Schritt überspringen.
+
+Das war's. App starten, losfahren, oben im Overlay sollte "Live" stehen.
+
+
+SO FÄHRST DU EINEN LAUF
+-----------------------
+
+Komplett anhalten. Sobald das Overlay grün wird und "Ready - launch!" zeigt,
+Vollgas. Die Zeit startet von selbst, sobald du dich bewegst, und der Lauf
+endet, wenn du bremst oder stehen bleibst.
+
+  O              Overlay ein- / ausblenden
+  Shift+O        aktuellen Lauf zurücksetzen
+  Strg+Shift+O   alles für dieses Auto zurücksetzen, auch die Bestzeiten
+                 (zweimal drücken - damit es nicht aus Versehen passiert)
+  Strg+O         Einstellungen öffnen
+
+Alle Tasten kannst du in den Einstellungen ändern, dort lässt sich auch die
+Sprache auf Deutsch umstellen. Mit der Maus verschiebst du das Overlay, ein
+Rechtsklick zeigt weitere Optionen. Über das kleine Tacho-Symbol neben der
+Uhr beendest du die App.
+
+Unten rechts gibt's einen "Compact mode"-Knopf, wenn du nur das Nötigste
+sehen willst.
+
+
+KLAPPT WAS NICHT?
+-----------------
+
+"No data" ............ Data-Out-Einstellungen nochmal prüfen. Bei Game Pass
+                       brauchst du Schritt 4.
+Overlay unsichtbar ... Spiel auf randloses Fenster stellen.
+"Unknown car" ........ Rechtsklick aufs Overlay, "Name this car" wählen.
+                       Autos aus neueren Updates fehlen eventuell noch.
+
+Deine Einstellungen und Bestzeiten liegen in %APPDATA%\FH Drag Telemetry und
+bleiben auch nach einem Update oder Deinstallieren erhalten. Wenn etwas
+schiefgeht, hilft mir die log.txt aus diesem Ordner sehr - poste sie gerne in
+den Kommentaren auf Nexus.
+
+Viel Spaß und gute Starts!

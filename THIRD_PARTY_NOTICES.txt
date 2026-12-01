@@ -1,0 +1,48 @@
+FH Drag Telemetry includes or is built with the following third-party components.
+
+===============================================================================
+1. Forza Horizon 6 car ordinal list (file: fh6_autos.tsv)
+   Source: https://gist.github.com/HDR/0659d1717bc61504bf83750628963f4f
+   A few obvious typos were corrected.
+-------------------------------------------------------------------------------
+MIT License
+
+Copyright (c) 2026 Martin Refseth
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+===============================================================================
+2. Python runtime (bundled in the .exe)
+   Copyright (c) 2001-2026 Python Software Foundation. All rights reserved.
+   Licensed under the Python Software Foundation License Version 2.
+   Full text: https://docs.python.org/3/license.html
+
+===============================================================================
+3. Tcl/Tk (bundled in the .exe, used for the user interface)
+   Copyright (c) the Regents of the University of California, Sun Microsystems,
+   Inc., Scriptics Corporation, ActiveState Corporation and other parties.
+   Licensed under the Tcl/Tk license (BSD-style).
+   Full text: https://www.tcl-lang.org/software/tcltk/license.html
+
+===============================================================================
+4. PyInstaller bootloader (used to create the .exe)
+   Copyright (c) 2010-2026 PyInstaller Development Team.
+   Licensed under the GPL 2.0 with a special exception that allows distributing
+   programs built with PyInstaller under any license.
+   Full text: https://github.com/pyinstaller/pyinstaller/blob/develop/COPYING.txt
